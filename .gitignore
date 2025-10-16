@@ -1,0 +1,16 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.crash.log
+.terraform/
+.terraform.lock.hcl
+
+# Node/General
+node_modules/
+
+# Python
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
